@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an economist working on **intergenerational mobility, family economics, and the economics of education**. I use large-scale administrative data from the Netherlands and Australia, combined with novel quasi-experimental designs and machine learning approaches, to study how family background and public policy shape children's opportunities.
+I am an economist working on **intergenerational mobility, family economics, and the economics of education**. My research focuses on how family and public policy shape children's opportunities. 
 
 I am now a Postdoctoral Research Fellow at the [University of Technology Sydney](https://www.uts.edu.au/), where I work with Peter Siminski, Nathan Deutscher, Roger Wilkins, and Bhashkar Mazumder on the ARC Discovery Project *Inequality and Intergenerational Mobility: Measuring What Matters and Why*. I am also a Fellow of the [Tax and Transfer Policy Institute](https://crawford.anu.edu.au/ttpi) at the Australian National University.
 
